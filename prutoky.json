@@ -1,0 +1,230 @@
+{
+ "stav": "",
+ "zdroj": "ČHMÚ",
+ "stanice": [
+  {
+   "id": "200100",
+   "stanice": "Praha – Chuchle",
+   "reka": "Vltava",
+   "spa": [
+    128,
+    224,
+    306
+   ],
+   "suchoQ": 47.4,
+   "cas": "",
+   "h": null,
+   "h6": null,
+   "q": null,
+   "q6": null
+  },
+  {
+   "id": "203000",
+   "stanice": "Vraňany",
+   "reka": "Vltava",
+   "spa": [
+    370,
+    510,
+    610
+   ],
+   "suchoQ": 50.2,
+   "cas": "",
+   "h": null,
+   "h6": null,
+   "q": null,
+   "q6": null
+  },
+  {
+   "id": "199200",
+   "stanice": "Praha – Radotín",
+   "reka": "Berounka",
+   "spa": [
+    null,
+    null,
+    null
+   ],
+   "suchoQ": 6.66,
+   "cas": "",
+   "h": null,
+   "h6": null,
+   "q": null,
+   "q6": null
+  },
+  {
+   "id": "167200",
+   "stanice": "Nespeky",
+   "reka": "Sázava",
+   "spa": [
+    230,
+    300,
+    380
+   ],
+   "suchoQ": 3.11,
+   "cas": "",
+   "h": null,
+   "h6": null,
+   "q": null,
+   "q6": null
+  },
+  {
+   "id": "151000",
+   "stanice": "Písek",
+   "reka": "Otava",
+   "spa": [
+    250,
+    320,
+    380
+   ],
+   "suchoQ": 5.74,
+   "cas": "",
+   "h": null,
+   "h6": null,
+   "q": null,
+   "q6": null
+  },
+  {
+   "id": "061000",
+   "stanice": "Přelouč",
+   "reka": "Labe",
+   "spa": [
+    240,
+    330,
+    400
+   ],
+   "suchoQ": 13.6,
+   "cas": "",
+   "h": null,
+   "h6": null,
+   "q": null,
+   "q6": null
+  },
+  {
+   "id": "080000",
+   "stanice": "Nymburk",
+   "reka": "Labe",
+   "spa": [
+    310,
+    400,
+    440
+   ],
+   "suchoQ": null,
+   "cas": "",
+   "h": null,
+   "h6": null,
+   "q": null,
+   "q6": null
+  },
+  {
+   "id": "204000",
+   "stanice": "Mělník",
+   "reka": "Labe",
+   "spa": [
+    400,
+    500,
+    550
+   ],
+   "suchoQ": null,
+   "cas": "",
+   "h": null,
+   "h6": null,
+   "q": null,
+   "q6": null
+  },
+  {
+   "id": "221000",
+   "stanice": "Ústí nad Labem",
+   "reka": "Labe",
+   "spa": [
+    450,
+    530,
+    600
+   ],
+   "suchoQ": 87.8,
+   "cas": "",
+   "h": null,
+   "h6": null,
+   "q": null,
+   "q6": null
+  },
+  {
+   "id": "240000",
+   "stanice": "Děčín",
+   "reka": "Labe",
+   "spa": [
+    400,
+    490,
+    560
+   ],
+   "suchoQ": 96.8,
+   "cas": "",
+   "h": null,
+   "h6": null,
+   "q": null,
+   "q6": null
+  },
+  {
+   "id": "413000",
+   "stanice": "Spytihněv",
+   "reka": "Morava",
+   "spa": [
+    400,
+    500,
+    600
+   ],
+   "suchoQ": 8.13,
+   "cas": "",
+   "h": null,
+   "h6": null,
+   "q": null,
+   "q6": null
+  },
+  {
+   "id": "421500",
+   "stanice": "Strážnice",
+   "reka": "Morava",
+   "spa": [
+    530,
+    600,
+    660
+   ],
+   "suchoQ": 8,
+   "cas": "",
+   "h": null,
+   "h6": null,
+   "q": null,
+   "q6": null
+  },
+  {
+   "id": "435000",
+   "stanice": "Znojmo",
+   "reka": "Dyje",
+   "spa": [
+    195,
+    230,
+    290
+   ],
+   "suchoQ": 2.82,
+   "cas": "",
+   "h": null,
+   "h6": null,
+   "q": null,
+   "q6": null
+  },
+  {
+   "id": "294000",
+   "stanice": "Bohumín",
+   "reka": "Odra",
+   "spa": [
+    400,
+    500,
+    600
+   ],
+   "suchoQ": 8.36,
+   "cas": "",
+   "h": null,
+   "h6": null,
+   "q": null,
+   "q6": null
+  }
+ ]
+}

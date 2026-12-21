@@ -1,0 +1,57 @@
+// Čtení úředních opatření Státní plavební správy a vodočtů ČHMÚ. Žádné knihovny, jen text a pravidla.
+export const SPS = "https://web.sps.gov.cz/predpisy/";
+const ENT = { nbsp: " ", amp: "&", lt: "<", gt: ">", quot: '"', bdquo: "„", ldquo: "“", rdquo: "”", ndash: "–", mdash: "—", hellip: "…", deg: "°", sect: "§" };
+export const cisty = (h) => h.replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&(\w+);/g, (m, n) => ENT[n] ?? m).replace(/\s+/g, " ").replace(/ ([,.;:])/g, "$1").trim();
+const velke = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+const iso = (d, m, r) => `${r}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+const MES = ["ledna", "února", "března", "dubna", "května", "června", "července", "srpna", "září", "října", "listopadu", "prosince"], MES1 = ["leden", "únor", "březen", "duben", "květen", "červen", "červenec", "srpen", "září", "říjen", "listopad", "prosinec"];
+const mesic = (m) => { const i = MES.indexOf(m.toLowerCase()); return (i < 0 ? MES1.indexOf(m.toLowerCase()) : i) + 1; };
+const zkrat = (t, n) => (t.length > n ? t.slice(0, t.lastIndexOf(" ", n)) + "…" : t);
+
+export const seznam = (html) => [...html.matchAll(/<tr[^>]*onclick="[^"]*id=(\d+)[^"]*"[^>]*>([\s\S]*?)<\/tr>/gi)].map(([, id, r]) => { const b = [...r.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((x) => cisty(x[1])); return { id, cislo: b[0], nazev: b[1], od: b[2] || "" }; });
+
+// všechna data ve větě: 23.12.2026, 7. 8. 2026, 21. a 22. prosince 2026
+export function data(t) {
+  const o = [];
+  for (const [, d, m, r] of t.matchAll(/(\d{1,2})\. ?(\d{1,2})\. ?(20\d\d)/g)) o.push(iso(d, m, r));
+  for (const [, dny, m, r] of t.matchAll(/((?:\d{1,2}\.(?:,| a| až|–|-)? ?)+)(\p{L}+) (20\d\d)/gu)) if (mesic(m)) for (const [, d] of dny.matchAll(/(\d{1,2})\./g)) o.push(iso(d, mesic(m), r));
+  return o.sort();
+}
+export function opatreni(x, html) {
+  const t = cisty(html), a = t.match(/Předmět úpravy ([\s\S]*?) ?Článek 2/)?.[1]; if (!a) return null;
+  const sl = a.match(/ (zastavuje|omezuje|upravuje) plavební provoz/); if (!sl) return null;      // vymezené plochy pro skútry a lyžování sem nepatří
+  const zb = a.slice(sl.index + sl[0].length).replace(/^[: ]+/, "");
+  const ter = zb.match(/(?:ve dnech |ode dne |dne |od )(?:od )?\d{1,2}\.[^;]*?(?=\.(?: [A-ZČŘŠŽ]|$)|, a to za|$)/)?.[0]?.trim() || "", d = data(ter);
+  const odvolani = /do odvolání/.test(ter) || (/^od/.test(ter) && d.length === 1), od = d[0] || "", konec = odvolani || !d.length ? "" : d.at(-1);
+  const v = zb.match(/vodní cestě (?:řeka |řece )?(\p{Lu}\p{L}+)/u)?.[1] || "", voda = { Vltavě: "Vltava", Labi: "Labe", Ohři: "Ohře", Moravě: "Morava", Mži: "Mže", Berounce: "Berounka" }[v] || v;
+  const kom = x.nazev.match(/přes (malou |velkou )?plavební komoru ([^,(]+?)(?:,| \(| ř\. ?km|$)/);
+  const misto = x.nazev.replace(/^.*?vodní cestě /, "").replace(/, a to .*$/, "").replace(/(?<! (?:po|a|až|od)),? (?:v )?(ř|k)\. ?km\.? ?[\d,]+$/, "").trim();
+  const clanek2 = (t.match(/Článek 2 ?[^.]*?plavebního provozu ([\s\S]*?) Článek 3/)?.[1] || "").replace(/^(a přerušení plavebního provozu )/, "");
+  const veta = clanek2.split(/(?<=[^\d\s.]{3}\.) (?=\p{Lu})/u)[0] || "";
+  return { datum: x.od.split(".").reverse().map((c) => c.trim().padStart(2, "0")).join("-"), typ: { zastavuje: "zastaveno", omezuje: "omezeno", upravuje: "omezeno" }[sl[1]], voda, nadpis: kom ? `${{ "malou ": "Malá plavební", "velkou ": "Velká plavební" }[kom[1]] || "Plavební"} komora ${kom[2].trim()}` : velke(misto), kdy: ter ? velke(ter.replace(/(\d)\. ?(\d{1,2})\. ?(20\d\d)/g, "$1. $2. $3").replace(/\b0(\d)\./g, "$1.").replace(/ hodin(?= )/g, "")) : "", od, do: konec, text: zkrat(veta, 240), zdroj: `Státní plavební správa · ${x.cislo}`, url: `${SPS}predpis.php?typ=oop&id=${x.id}` };
+}
+export function informace(x, html) {
+  const t = cisty(html), z = t.match(/ze dne (\d{1,2})\. ?(\d{1,2})\. ?(20\d\d)/), d = t.match(/Platí do: ?(\d{1,2})\. ?(\d{1,2})\. ?(20\d\d)/); if (!z) return null;
+  const telo = t.slice(t.indexOf(x.nazev) + x.nazev.length).trim();
+  return { datum: iso(...z.slice(1)), typ: "info", voda: "", nadpis: velke(x.nazev.replace(/^o /, "Informace o ")), kdy: "", od: "", do: d ? iso(...d.slice(1)) : "", text: zkrat(telo.split(/(?<=[^\d\s.]{4}[.:]) (?=\p{Lu})/u)[0], 240), zdroj: `Státní plavební správa · ${x.cislo}`, url: `${SPS}predpis.php?typ=i&id=${x.id}` };
+}
+export async function zpravy(nacti, dnes, vlastni = []) {
+  const o = [];
+  const s = seznam(await nacti(SPS + "?typ=oop")); if (s.length < 5) throw new Error("Seznam opatření má jen " + s.length + " řádků, stránka se asi změnila.");
+  for (const x of s) if (/^o (zastavení|omezení|úpravě)|upravuje plavební provoz/.test(x.nazev)) { const z = opatreni(x, await nacti(`${SPS}predpis.php?typ=oop&id=${x.id}`)); if (z && !(z.do && z.do < dnes)) o.push(z); }
+  if (!o.length) throw new Error("Z opatření se nepovedlo přečíst ani jedno.");
+  const pred = new Date(Date.parse(dnes) - 90 * 864e5).toISOString().slice(0, 10);
+  for (const x of seznam(await nacti(SPS + "?typ=i")).slice(0, 6)) { const z = informace(x, await nacti(`${SPS}predpis.php?typ=i&id=${x.id}`)); if (z && z.datum >= pred && !(z.do && z.do < dnes)) o.push(z); }
+  return { aktualizace: dnes, zpravy: [...o, ...vlastni.filter((z) => !(z.do && z.do < dnes))].sort((a, b) => b.datum.localeCompare(a.datum)) };
+}
+// průtoky: stanice a jejich limity zůstávají, mění se jen naměřené hodnoty
+export async function prutoky(nacti, stare) {
+  let max = "", ok = 0; const stanice = [];
+  for (const s of stare.stanice) try {
+    const ts = JSON.parse(await nacti(`https://opendata.chmi.cz/hydrology/now/data/0-203-1-${s.id}.json`)).objList[0].tsList, r = { ...s };
+    for (const [kod, a, b] of [["H", "h", "h6"], ["Q", "q", "q6"]]) { const v = ts.find((x) => x.tsConID === kod)?.tsData.filter((x) => x.value != null) || [], p = v.at(-1); r[a] = r[b] = null; if (!p) continue; const c = Date.parse(p.dt) - 6 * 36e5; r[a] = p.value; r[b] = v.findLast((x) => Date.parse(x.dt) <= c)?.value ?? null; r.cas = p.dt; if (p.dt > max) max = p.dt; }
+    stanice.push(r); ok++;
+  } catch (e) { console.warn("Stanice", s.id, e.message); stanice.push(s); }
+  if (!ok) throw new Error("ČHMÚ nevrátilo ani jednu stanici.");
+  return { stav: max, zdroj: stare.zdroj, stanice };
+}
