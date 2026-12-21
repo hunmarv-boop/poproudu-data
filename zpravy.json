@@ -111,15 +111,18 @@
   },
   {
    "datum": "2026-11-04",
-   "typ": "info",
-   "voda": "",
-   "nadpis": "Informace o mimořádné manipulaci VD Kořensko na toku Vltavy",
-   "kdy": "",
-   "od": "",
+   "typ": "omezeno",
+   "voda": "Vltava",
+   "nadpis": "Mimořádné manipulaci VD Kořensko na toku Vltavy",
+   "kdy": "Od 4. 11. 2026 do 1. 3. 2027",
+   "od": "2026-11-04",
    "do": "2027-03-01",
-   "text": "Státní plavební správa oznamuje, že v rámci akce „Týn nad Vltavou, rozšíření přístaviště v ř. km 204,91-205,00, CCTV a osvětlení“ bude dne 9.11.2026 v 7:00 hodin zahájeno snižování hladiny v úseku VD Kořensko až plavební komora…",
+   "text": "V rámci akce „Týn nad Vltavou, rozšíření přístaviště v ř. km 204,91-205,00, CCTV a osvětlení“ bude dne 9.11.2026 v 7:00 hodin zahájeno snižování hladiny v úseku VD Kořensko až plavební komora Hněvkovice-jez z kóty 352,40 m n. m. s cílem, že dne 10.11.2026 v 8:00 hodin bude hladina na kótě 350,80 m n. m. Na začátku prosince se…",
    "zdroj": "Státní plavební správa · I-2026/19/0",
-   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=484"
+   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=484",
+   "a": 200.41,
+   "b": 208.9,
+   "mel": true
   },
   {
    "datum": "2026-10-30",
@@ -146,6 +149,21 @@
    "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1724"
   },
   {
+   "datum": "2026-10-09",
+   "typ": "omezeno",
+   "voda": "Vltava",
+   "nadpis": "Úpravě proplavování plavebními komorami na vltavské vodní cestě",
+   "kdy": "Od 9. 10. 2026 do odvolání",
+   "od": "2026-10-09",
+   "do": "",
+   "text": "Dochází k omezení rychlosti proplavování na plavebních komorách vltavské vodní cesty v úseku od VD Slapy po soutok s Labem v Mělníku. Proplavovací doba na jednotlivých plavebních komorách bude tedy prodloužena až na dvojnásobek stávajících časů proplavení.",
+   "zdroj": "Státní plavební správa · I-2026/10/0",
+   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=475",
+   "a": 0,
+   "b": 91.5,
+   "mel": false
+  },
+  {
    "datum": "2026-09-22",
    "typ": "zastaveno",
    "voda": "Morava",
@@ -156,6 +174,18 @@
    "text": "Úsek vodní cesty od ř. km 138,500 po ř. km 145,160 od plavební komory Nedakonice po plavební komoru Kunovský les je mimo provoz.",
    "zdroj": "Státní plavební správa · O-2026/52/0",
    "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1703"
+  },
+  {
+   "datum": "2026-09-01",
+   "typ": "omezeno",
+   "voda": "Vltava",
+   "nadpis": "Předpokládaném vývoji hladin v nádržích Vltavské kaskády",
+   "kdy": "Od 1. 9. 2026 do odvolání",
+   "od": "2026-09-01",
+   "do": "",
+   "text": "Pokud bude současné extrémní sucho pokračovat a hladina v nádrži VD Orlík klesne na kótu 334,60 m n. m., bude prázdnění této nádrže pozastaveno a minimální odtok z Vltavské kaskády v množství 40 m³/s pro zajištění ekologických funkcí toku a vodárenských odběrů bude zajišťován ze zásobního prostoru VD Slapy. To znamená, že…",
+   "zdroj": "Státní plavební správa · I-2026/7/2",
+   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=473"
   },
   {
    "datum": "2026-08-26",
@@ -194,6 +224,18 @@
    "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1679"
   },
   {
+   "datum": "2026-08-14",
+   "typ": "omezeno",
+   "voda": "Vltava",
+   "nadpis": "Poklesu hladiny na nádrži VD Lipno",
+   "kdy": "Od 14. 8. 2026 do odvolání",
+   "od": "2026-08-14",
+   "do": "",
+   "text": "Vzhledem k nepříznivé hydrologické situaci v povodí toku Vltavy došlo k poklesu hladiny vody na nádrži VD Lipno pod kótu 723,10 m n. m. V souladu s Informací Státní plavební správy č. 15/2015 ze dne 19.05.2015 lze při současných podmínkách garantovat parametry plavební dráhy (plavební hloubku) 200 cm již pouze v úseku ř. km…",
+   "zdroj": "Státní plavební správa · I-2026/8/0",
+   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=471"
+  },
+  {
    "datum": "2026-08-07",
    "typ": "omezeno",
    "voda": "Labe",
@@ -218,6 +260,45 @@
    "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1658"
   },
   {
+   "datum": "2026-07-30",
+   "typ": "omezeno",
+   "voda": "Vltava",
+   "nadpis": "Poklesu hladiny na nádrži VD Hracholusky",
+   "kdy": "Od 30. 7. 2026 do odvolání",
+   "od": "2026-07-30",
+   "do": "",
+   "text": "Došlo vzhledem k nepříznivé hydrologické situaci v povodí toku Mže dne 30.07.2026 k poklesu hladiny vody na nádrži VD Hracholusky pod kótu 351,10 m n. m. V souladu s Informací Státní plavební správy č. 15/2015 ze dne 19.05.2015 lze při současných podmínkách garantovat parametry plavební dráhy (plavební hloubku) 120 cm již pouze…",
+   "zdroj": "Státní plavební správa · I-2026/3/1",
+   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=468"
+  },
+  {
+   "datum": "2026-07-09",
+   "typ": "omezeno",
+   "voda": "Vltava",
+   "nadpis": "Přerušení přepravy lodním výtahem přes vodní dílo Orlík",
+   "kdy": "Od 9. 7. 2026 do odvolání",
+   "od": "2026-07-09",
+   "do": "",
+   "text": "S ohledem na hydrologickou situaci v povodí Vltavy nebude možné od pátku 10.07.2026 provozovat lodní výtah přes VD Orlík z důvodu poklesu hladiny v nádrži pod provozní minimum lodního výtahu na kótě 342,50 m n. m. Bpv. Provoz lodního výtahu bude přerušen do doby, než dojde k vzestupu přítoků do nádrže a hladina v nádrži opět…",
+   "zdroj": "Státní plavební správa · I-2026/2/1",
+   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=465"
+  },
+  {
+   "datum": "2026-06-08",
+   "typ": "omezeno",
+   "voda": "Vltava",
+   "nadpis": "Omezení plavebního provozu v úseku Podolsko – plavební komora Kořensko na nádrži VD Orlík",
+   "kdy": "Od 8. 6. 2026 do odvolání",
+   "od": "2026-06-08",
+   "do": "",
+   "text": "Při poklesu hladiny pod kótu 345,60 m n. m. Bpv nejsou v úseku ř. km 200,40 (Kořensko) až ř. km 182,66 (Podolsko) garantovány ponory plavidel 1,30 m, a to ani v plavební dráze vymezené plovoucím plavebním značením (zelené a červené bóje). Plavební úřad proto nedoporučuje plavbu plavidel se strojním pohonem, plavidel půjčoven a…",
+   "zdroj": "Státní plavební správa · 17/2026",
+   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=462",
+   "a": 182.66,
+   "b": 200.4,
+   "mel": true
+  },
+  {
    "datum": "2026-05-19",
    "typ": "zastaveno",
    "voda": "Vltava",
@@ -228,6 +309,18 @@
    "text": "Po dobu zastavení plavby přes malou plavební komoru Praha-Štvanice je proplavování zajištěno přes velkou plavební komoru Praha-Štvanice.",
    "zdroj": "Státní plavební správa · 72/2026",
    "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1615"
+  },
+  {
+   "datum": "2026-04-30",
+   "typ": "omezeno",
+   "voda": "Vltava",
+   "nadpis": "Zásadách pro manipulaci s plavidly na lodním výtahu pro sportovní plavidla na vodním díle Orlík",
+   "kdy": "Od 30. 4. 2026 do odvolání",
+   "od": "2026-04-30",
+   "do": "",
+   "text": "Lodní výtah je schopen přepravovat plavidla o maximálních rozměrech: délce10,0 m (v závislosti na tvaru dna plavidla a přídavných zařízeních a plavidla, která svou konstrukcí umožňují naplutí přídí k přednímu vázacímu oku vozíku), šířce 3,0 m, ponoru 1,30 m (až 1,4 m v závislosti na hydrodynamických podmínkách na VD Kamýk),…",
+   "zdroj": "Státní plavební správa · 13/2026",
+   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=458"
   },
   {
    "datum": "2025-12-09",
@@ -254,6 +347,21 @@
    "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1507"
   },
   {
+   "datum": "2025-08-27",
+   "typ": "omezeno",
+   "voda": "Morava",
+   "nadpis": "Poklesu hladiny na sledované vodní cestě řeka Morava",
+   "kdy": "Od 27. 8. 2025 do odvolání",
+   "od": "2025-08-27",
+   "do": "",
+   "text": "Vlivem dlouhotrvajícího sucha a následným extrémně nízkým průtokům není správce vodní cesty schopen zajistit odpovídající plavební hladinu a tím zaručit bezpečnou plavební hloubku ve zdrži jezu Hodonín v km 101,823 až po ř. km 109,500 na sledované vodní cestě řeka Morava. V zájmu zajištění bezpečnosti a plynulosti provozu na…",
+   "zdroj": "Státní plavební správa · 27/2025",
+   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=430",
+   "a": 101.823,
+   "b": 109.5,
+   "mel": true
+  },
+  {
    "datum": "2025-08-20",
    "typ": "zastaveno",
    "voda": "Vltava",
@@ -266,6 +374,18 @@
    "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1475"
   },
   {
+   "datum": "2025-08-19",
+   "typ": "omezeno",
+   "voda": "",
+   "nadpis": "Poklesu hladiny na vodním díle přehradní nádrž Nové Mlýny III",
+   "kdy": "Od 19. 8. 2025 do odvolání",
+   "od": "2025-08-19",
+   "do": "",
+   "text": "Státní plavební správa na základě informací získaných od Povodí Moravy, s. p. závod Střední Morava upozorňuje, že vzhledem k hydrologické situaci dochází na přehradní nádrži Nové Mlýny III. k poklesu provozní vodní hladiny pod kótu 169,70 m n. m. Bpv. Z tohoto důvodu není v celé části přehradní nádrže Nové Mlýny III nacházející…",
+   "zdroj": "Státní plavební správa · 24/2025",
+   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=427"
+  },
+  {
    "datum": "2025-02-07",
    "typ": "zastaveno",
    "voda": "Morava",
@@ -276,6 +396,18 @@
    "text": "Plavba všech plavidel je z důvodu havarijního stavu mostu (ev. č.: 425-031) na silnici II/425 Lanžhot – Brodské (ř.km 79,100) na sledované vodní cestě řeka Morava v k. ú. obce Lanžhot zakázána.",
    "zdroj": "Státní plavební správa · 2/2025",
    "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1373"
+  },
+  {
+   "datum": "2025-02-06",
+   "typ": "omezeno",
+   "voda": "Vltava",
+   "nadpis": "Provozování pohyblivých mostů na plavebním kanále Vraňany – Hořín",
+   "kdy": "Od 6. 2. 2025 do odvolání",
+   "od": "2025-02-06",
+   "do": "",
+   "text": "Na plavebním kanále Vraňany – Hořín je obnoven provoz pohyblivých mostů: Vraňany (silniční most – k. km 9,27), Lužec nad Vltavou (železniční most – k. km 6,53), Lužec nad Vltavou (silniční most – k. km 6,44). Provoz pohyblivých mostů je v provizorním režimu a objednání na všední den je tak možné nejpozději den předem do 14:30…",
+   "zdroj": "Státní plavební správa · 5/2025",
+   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=408"
   },
   {
    "datum": "2024-08-23",
