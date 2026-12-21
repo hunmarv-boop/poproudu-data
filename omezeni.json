@@ -1,5 +1,5 @@
 {
- "aktualizace": "2026-12-21T20:24:00.015Z",
+ "aktualizace": "2026-12-21T20:29:15.327Z",
  "zdroj": "API/Service NtS v3 incorporated from EuRIS (eurisportal.eu)",
  "omezeni": [
   {
@@ -16,6 +16,24 @@
    "nejde": false,
    "a": 22.7,
    "b": 23.4
+  },
+  {
+   "c": "2026/1660/0",
+   "od": "2026-09-29",
+   "do": "2027-04-28",
+   "duvod": "WORK",
+   "text": "",
+   "sps": "oop-1683",
+   "denne": false,
+   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F1660%2F0&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
+   "v": "B",
+   "kod": "NOSERV",
+   "nejde": true,
+   "a": 26.8,
+   "b": 26.8,
+   "kom": [
+    "37"
+   ]
   },
   {
    "c": "2026/1811/0",
@@ -77,6 +95,22 @@
    "jedna": false
   },
   {
+   "c": "2026/1660/0",
+   "od": "2026-09-29",
+   "do": "2027-04-28",
+   "duvod": "WORK",
+   "text": "",
+   "sps": "oop-1683",
+   "denne": false,
+   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F1660%2F0&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
+   "v": "B",
+   "kod": "NOSERV",
+   "nejde": true,
+   "a": 27.1,
+   "b": 27.2,
+   "kom": []
+  },
+  {
    "c": "2026/1812/0",
    "od": "2026-10-15",
    "do": "2027-04-15",
@@ -95,38 +129,6 @@
    ],
    "cast": "CZZSE07006LOKB100333",
    "jedna": false
-  },
-  {
-   "c": "2026/1660/0",
-   "od": "2026-09-29",
-   "do": "2027-04-28",
-   "duvod": "WORK",
-   "text": "",
-   "sps": "oop-1683",
-   "denne": false,
-   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F1660%2F0&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
-   "v": "B",
-   "kod": "NOSERV",
-   "nejde": true,
-   "a": 138.5,
-   "b": 138.6,
-   "kom": []
-  },
-  {
-   "c": "2026/1660/0",
-   "od": "2026-09-29",
-   "do": "2027-04-28",
-   "duvod": "WORK",
-   "text": "",
-   "sps": "oop-1683",
-   "denne": false,
-   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F1660%2F0&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
-   "v": "B",
-   "kod": "NOSERV",
-   "nejde": true,
-   "a": 138.8,
-   "b": 138.9,
-   "kom": []
   },
   {
    "c": "2025/2727/3",
