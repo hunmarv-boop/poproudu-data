@@ -18,7 +18,7 @@ export function radek(r) {                        // řádek seznamu komor
   const id = r.match(/13730000(\d\d)/)?.[1]; if (!id) return null;
   const cast = [...r.matchAll(/<td>(CZ\w+)<\/td>\s*<td>\d+<\/td>\s*<td>([^<]*)<\/td>\s*<td>([\d,]+) x ([\d,]+) m\s*<\/td>\s*<td>[^<]*<\/td>\s*<td>([^<]*)<\/td>/g)].map((m) => ({ isrs: m[1], n: cisty(m[2]), s: m[3], d: m[4], p: m[5].match(/[\d,]+/)?.[0] }));
   const nej = cast.toSorted((p, q) => parseFloat(q.d) - parseFloat(p.d))[0];
-  return { id, isrs: cast.map((c) => c.isrs), tel: [...r.matchAll(/\+420 (\d{3} \d{3} \d{3})/g)].map((m) => m[1]).filter((t, i, a) => a.indexOf(t) === i), vhf: +(r.match(/VHF\s?(\d+)/)?.[1] || 0) || undefined, ...(nej && { lod: `${cz(nej.s)} × ${cz(nej.d)}`, ponor: nej.p ? cz(nej.p) : undefined }) };
+  return { id, isrs: cast.map((c) => c.isrs), tel: [...r.matchAll(/\+420\s*(\d{3})\s*(\d{3})\s*(\d{3})/g)].map((m) => m.slice(1).join(" ")).filter((t, i, a) => a.indexOf(t) === i), vhf: +(r.match(/VHF\s?(\d+)/)?.[1] || 0) || undefined, ...(nej && { lod: `${cz(nej.s)} × ${cz(nej.d)}`, ponor: nej.p ? cz(nej.p) : undefined }) };
 }
 export function doba(html) {                      // provozní doba z detailu komory
   const i = html.indexOf("lockSimpleCalendar"), t = html.slice(i, html.indexOf("</table>", i)); if (i < 0) return [];
@@ -79,7 +79,7 @@ export async function komory(nacti, dnes, zaklad, stare) {
     // kde LAVDIS končí, naváže letní doba z informace úřadu; mezi obdobími je mimo sezónu
     const posl = d.map((x) => x.do).sort().at(-1) || plus(dnes, -1);
     for (const x of leto[k.id] || []) if (x.do > posl && x.od < konec) d.push({ ...x, od: x.od > posl ? x.od : plus(posl, 1) });
-    if (leto[k.id]) { let c = posl; for (const x of d.filter((q) => q.p).sort((a, b) => a.od.localeCompare(b.od))) { if (x.od > plus(c, 1)) d.push({ od: plus(c, 1), do: plus(x.od, -1), dny: [{ d: "1234567", sv: false, iv: [] }], p: 1 }); if (x.do > c) c = x.do; } }
+    if (leto[k.id]) { let c = posl; for (const x of d.filter((q) => q.p).sort((a, b) => a.od.localeCompare(b.od))) { if (x.od > plus(c, 7)) d.push({ od: plus(c, 1), do: plus(x.od, -1), dny: [{ d: "1234567", sv: false, iv: [] }], p: 1 }); if (x.do > c) c = x.do; } }
     rezimy[k.id] = d.sort((a, b) => a.od.localeCompare(b.od)); const { sps, ...cist } = k;
     out.push({ ...cist, ...Object.fromEntries(Object.entries({ tel: r.tel?.length ? r.tel : undefined, vhf: r.vhf, lod: r.lod, ponor: r.ponor, isrs: r.isrs }).filter(([, x]) => x)), rez: k.id });
   }

@@ -36,12 +36,13 @@ export function informace(x, html) {
   return { datum: iso(...z.slice(1)), typ: "info", voda: "", nadpis: velke(x.nazev.replace(/^o /, "Informace o ")), kdy: "", od: "", do: d ? iso(...d.slice(1)) : "", text: zkrat(telo.split(/(?<=[^\d\s.]{4}[.:]) (?=\p{Lu})/u)[0], 240), zdroj: `Státní plavební správa · ${x.cislo}`, url: `${SPS}predpis.php?typ=i&id=${x.id}` };
 }
 // informace úřadu, které se týkají přímo plavby (málo vody, snížená hladina, pomalejší proplavování)
-const VODNI = /hladin|omezení plavebního provozu|manipulac|přerušení (přepravy|provozu)|úpravě proplavování|pohyblivých mostů/;
+const PAD = [["Informace o poklesu", "Pokles"], ["Informace o mimořádné manipulaci", "Mimořádná manipulace"], ["Informace o úpravě", "Úprava"], ["Informace o předpokládaném vývoji", "Předpokládaný vývoj"], ["Informace o přerušení", "Přerušení"], ["Informace o omezení", "Omezení"], ["Informace o provozování", "Provozování"]];
+const VODNI = /hladin|omezení plavebního provozu|manipulaci VD|přerušení (přepravy|provozu)|úpravě proplavování|pohyblivých mostů/;
 const kmen = (n) => n.split(" – ")[0].replace(/ nad (Vltavou|Labem|Moravou)$/, "");
 export function vodni(x, html, komory = []) {
   const z = informace(x, html); if (!z) return null;
   const t = cisty(html), telo = t.slice(t.indexOf(x.nazev) + x.nazev.length).split(/ ?(?:Touto [Ii]nformací se ruší|Platí:? do)/)[0].trim(), vse = x.nazev + " " + telo;
-  const voda = /řek[ay] Morav/.test(vse) ? "Morava" : /Vltav|Orlík|Slapy|Lipno/.test(vse) ? "Vltava" : /Mže|Hracholusky/.test(vse) ? "Mže" : /\bLab[ei]\b/.test(vse) ? "Labe" : "";
+  const kde = (s) => (/řek[ay] Morav/.test(s) ? "Morava" : /Mže|Hracholusky/.test(s) ? "Mže" : /[Vv]ltav|Orlík|Slapy|Lipno/.test(s) ? "Vltava" : /\bLab[ei]\b|labsk/.test(s) ? "Labe" : ""), voda = kde(x.nazev) || kde(telo);
   let a, b; const km = [...vse.matchAll(/ř\. ?km (\d+(?:,\d+)?)/g)].map((m) => parseFloat(m[1].replace(",", ".")));
   const us = vse.match(/v úseku (?:od )?(VD |plavební)[^.]{5,110}/)?.[0], v = { Vltava: "V", Labe: "L", Morava: "B" }[voda];
   if (us) {                                   // úsek popsaný jmény komor
@@ -49,9 +50,10 @@ export function vodni(x, html, komory = []) {
     const c = [...new Map(k.filter((q) => (kmen(q.q.n) === "Hněvkovice" ? q.jez === /jez/.test(us) : true)).map((q) => [q.i, q.q.km])).values()]; if (/soutok s Labem/.test(us)) c.push(0);
     if (c.length > 1) [a, b] = [Math.min(...c), Math.max(...c)];
   } else if (km.length > 1 && !/pouze v úseku/.test(vse)) { const c = km.slice(0, 2); [a, b] = [Math.min(...c), Math.max(...c)]; }
-  const vety = telo.split(/(?<=[^\d\s.]{3}\.) (?=\p{Lu})/u).map((s) => s.replace(/^.*?(?:upozorňuje|oznamuje|sděluje|Upozorňujeme|informujeme)[^,]*, (?:že )?/, "")).filter((s) => /hloub|ponor|nedoporuč|doporuč|zastaven|prodlouž|přeruš|nebude možné|omezení rychlosti|objednání/.test(s));
+  const vety = telo.replace(/m n\. ?m\.(?: Bpv\.?)? (?=\p{Lu}(?!pv))/gu, "mnm. ").split(/(?<=[^\d\s.]{3}\.) (?=\p{Lu})/u).map((s) => s.replace(/^.*?(?:upozorňuje|oznamuje|sděluje|Upozorňujeme|informujeme)[^,]*, (?:že )?/, ""));
+  const dul = vety.filter((s) => /hloub|ponor|oporuč|zastaven|prodlouž/.test(s)), jin = vety.filter((s) => /přeruš|nebude možné|omezení|objednání/.test(s)), vyb = dul.length ? dul : jin.length ? jin : vety;
   const mel = /hloub|ponor|nedoporučuje plavbu/.test(telo);
-  return { ...z, typ: "omezeno", voda, nadpis: z.nadpis.replace(/^Informace o /, "").replace(/ a aktuálním garantování.*$/, "").replace(/^\p{Ll}/u, (c) => c.toUpperCase()), kdy: z.do ? `Od ${den(z.datum)} do ${den(z.do)}` : `Od ${den(z.datum)} do odvolání`, od: z.datum, text: zkrat(velke((vety.length ? vety.slice(0, 3).join(" ") : telo)), 330), ...(a != null && { a, b, mel }) };
+  return { ...z, typ: "omezeno", voda, nadpis: PAD.reduce((s, [a, b]) => s.replace(a, b), z.nadpis).replace(/ a aktuálním garantování.*$/, ""), kdy: z.do ? `Od ${den(z.datum)} do ${den(z.do)}` : `Od ${den(z.datum)} do odvolání`, od: z.datum, text: zkrat(vyb.slice(0, 3).map(velke).join(" ").replace(/mnm\./g, "m n. m."), 420), ...(a != null && { a, b, mel }) };
 }
 const den = (d) => { const [r, m, x] = d.split("-"); return `${+x}. ${+m}. ${r}`; };
 export async function zpravy(nacti, dnes, vlastni = [], komory = []) {

@@ -16,7 +16,7 @@ export function zprava(x, xml, komory) {          // jeden záznam → seznam ú
   const spolecne = { c: x.number, od: x.dateStart.slice(0, 10), do: do_, duvod: jedno(xml, "reason_code"), text: cesky(jedno(xml, "contents")), sps: spis ? `${spis[1]}-${spis[2]}` : "", denne, url: `https://www.eurisportal.eu/nts?ntsnumber=${encodeURIComponent(x.number)}&organisation=${encodeURIComponent(x.organisation)}&messagetype=1` };
   for (const druh of ["object", "fairway_section"]) for (const g of vse(xml, druh)) {
     const geo = jedno(g, "geo_object"), ids = vse(geo, "id").map((s) => s.trim()), v = VODA[ids[0]?.slice(5, 7)]; if (!v) continue;
-    const typ = jedno(geo, "type_code"), km = ids.map((i) => +i.slice(-5) / 10), kody = new Map();
+    const typ = jedno(geo, "type_code"), km = ids.map((i) => +i.slice(-5) / 10).map((q) => (v === "B" && q > 60 ? Math.round((q - 111.75) * 10) / 10 : q)), kody = new Map();
     for (const l of vse(g, "limitation")) {
       const kod = jedno(l, "limitation_code"); if (!kod || VYNECHAT.has(kod)) continue;
       const p = vse(l, "limitation_period").map((q) => ({ od: jedno(q, "date_start").slice(0, 10), do: jedno(q, "date_end").slice(0, 10), h1: jedno(q, "time_start").slice(0, 5), h2: jedno(q, "time_end").slice(0, 5) }))[0] || { od: spolecne.od, do: do_ };
