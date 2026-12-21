@@ -35,13 +35,34 @@ export function informace(x, html) {
   const telo = t.slice(t.indexOf(x.nazev) + x.nazev.length).trim();
   return { datum: iso(...z.slice(1)), typ: "info", voda: "", nadpis: velke(x.nazev.replace(/^o /, "Informace o ")), kdy: "", od: "", do: d ? iso(...d.slice(1)) : "", text: zkrat(telo.split(/(?<=[^\d\s.]{4}[.:]) (?=\p{Lu})/u)[0], 240), zdroj: `Státní plavební správa · ${x.cislo}`, url: `${SPS}predpis.php?typ=i&id=${x.id}` };
 }
-export async function zpravy(nacti, dnes, vlastni = []) {
+// informace úřadu, které se týkají přímo plavby (málo vody, snížená hladina, pomalejší proplavování)
+const VODNI = /hladin|omezení plavebního provozu|manipulac|přerušení (přepravy|provozu)|úpravě proplavování|pohyblivých mostů/;
+const kmen = (n) => n.split(" – ")[0].replace(/ nad (Vltavou|Labem|Moravou)$/, "");
+export function vodni(x, html, komory = []) {
+  const z = informace(x, html); if (!z) return null;
+  const t = cisty(html), telo = t.slice(t.indexOf(x.nazev) + x.nazev.length).split(/ ?(?:Touto [Ii]nformací se ruší|Platí:? do)/)[0].trim(), vse = x.nazev + " " + telo;
+  const voda = /řek[ay] Morav/.test(vse) ? "Morava" : /Vltav|Orlík|Slapy|Lipno/.test(vse) ? "Vltava" : /Mže|Hracholusky/.test(vse) ? "Mže" : /\bLab[ei]\b/.test(vse) ? "Labe" : "";
+  let a, b; const km = [...vse.matchAll(/ř\. ?km (\d+(?:,\d+)?)/g)].map((m) => parseFloat(m[1].replace(",", ".")));
+  const us = vse.match(/v úseku (?:od )?(VD |plavební)[^.]{5,110}/)?.[0], v = { Vltava: "V", Labe: "L", Morava: "B" }[voda];
+  if (us) {                                   // úsek popsaný jmény komor
+    const k = komory.filter((q) => q.v === v && us.includes(kmen(q.n))).map((q) => ({ q, i: us.indexOf(kmen(q.n)), jez: / – jez$/.test(q.n) }));
+    const c = [...new Map(k.filter((q) => (kmen(q.q.n) === "Hněvkovice" ? q.jez === /jez/.test(us) : true)).map((q) => [q.i, q.q.km])).values()]; if (/soutok s Labem/.test(us)) c.push(0);
+    if (c.length > 1) [a, b] = [Math.min(...c), Math.max(...c)];
+  } else if (km.length > 1 && !/pouze v úseku/.test(vse)) { const c = km.slice(0, 2); [a, b] = [Math.min(...c), Math.max(...c)]; }
+  const vety = telo.split(/(?<=[^\d\s.]{3}\.) (?=\p{Lu})/u).map((s) => s.replace(/^.*?(?:upozorňuje|oznamuje|sděluje|Upozorňujeme|informujeme)[^,]*, (?:že )?/, "")).filter((s) => /hloub|ponor|nedoporuč|doporuč|zastaven|prodlouž|přeruš|nebude možné|omezení rychlosti|objednání/.test(s));
+  const mel = /hloub|ponor|nedoporučuje plavbu/.test(telo);
+  return { ...z, typ: "omezeno", voda, nadpis: z.nadpis.replace(/^Informace o /, "").replace(/ a aktuálním garantování.*$/, "").replace(/^\p{Ll}/u, (c) => c.toUpperCase()), kdy: z.do ? `Od ${den(z.datum)} do ${den(z.do)}` : `Od ${den(z.datum)} do odvolání`, od: z.datum, text: zkrat(velke((vety.length ? vety.slice(0, 3).join(" ") : telo)), 330), ...(a != null && { a, b, mel }) };
+}
+const den = (d) => { const [r, m, x] = d.split("-"); return `${+x}. ${+m}. ${r}`; };
+export async function zpravy(nacti, dnes, vlastni = [], komory = []) {
   const o = [];
   const s = seznam(await nacti(SPS + "?typ=oop")); if (s.length < 5) throw new Error("Seznam opatření má jen " + s.length + " řádků, stránka se asi změnila.");
   for (const x of s) if (/^o (zastavení|omezení|úpravě)|upravuje plavební provoz/.test(x.nazev)) { const z = opatreni(x, await nacti(`${SPS}predpis.php?typ=oop&id=${x.id}`)); if (z && !(z.do && z.do < dnes)) o.push(z); }
   if (!o.length) throw new Error("Z opatření se nepovedlo přečíst ani jedno.");
+  const inf = seznam(await nacti(SPS + "?typ=i")), voda = new Set(), rok = +dnes.slice(0, 4) - 1;
+  for (const x of inf) if (VODNI.test(x.nazev) && +(x.cislo.match(/20\d\d/) || [0])[0] >= rok) { const z = vodni(x, await nacti(`${SPS}predpis.php?typ=i&id=${x.id}`), komory); if (z && !(z.do && z.do < dnes)) { o.push(z); voda.add(x.id); } }
   const pred = new Date(Date.parse(dnes) - 90 * 864e5).toISOString().slice(0, 10);
-  for (const x of seznam(await nacti(SPS + "?typ=i")).slice(0, 6)) { const z = informace(x, await nacti(`${SPS}predpis.php?typ=i&id=${x.id}`)); if (z && z.datum >= pred && !(z.do && z.do < dnes)) o.push(z); }
+  for (const x of inf.slice(0, 6)) if (!voda.has(x.id)) { const z = informace(x, await nacti(`${SPS}predpis.php?typ=i&id=${x.id}`)); if (z && z.datum >= pred && !(z.do && z.do < dnes)) o.push(z); }
   return { aktualizace: dnes, zpravy: [...o, ...vlastni.filter((z) => !(z.do && z.do < dnes))].sort((a, b) => b.datum.localeCompare(a.datum)) };
 }
 // průtoky: stanice a jejich limity zůstávají, mění se jen naměřené hodnoty
