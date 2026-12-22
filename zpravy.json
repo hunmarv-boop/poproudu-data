@@ -2,6 +2,42 @@
  "aktualizace": "2026-12-22",
  "zpravy": [
   {
+   "datum": "2026-12-22",
+   "typ": "zastaveno",
+   "voda": "Vltava",
+   "nadpis": "Vltava v úseku ř. km 21,80 až 22,00",
+   "kdy": "Dne 1. ledna 2027, v době od 19:00 do 19:15 hodin",
+   "od": "2027-01-01",
+   "do": "2027-01-01",
+   "text": "Průběžná plavba je zastavena na vodní cestě Vltavě, v úseku ř. km 21,80 až 22,00, dne 01.01.2027 v době od 19:00 hodin do 19:15 hodin, mimo plavidla zajišťující bezpečný průběh akce.",
+   "zdroj": "Státní plavební správa · O-2026/80/0",
+   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1741"
+  },
+  {
+   "datum": "2026-12-22",
+   "typ": "omezeno",
+   "voda": "Vltava",
+   "nadpis": "Plavební komora Dolánky",
+   "kdy": "Od 4. 1. 2027 do 13. 2. 2027",
+   "od": "2027-01-04",
+   "do": "2027-02-13",
+   "text": "Proplavování přes plavební komoru Dolánky je upraveno následovně: pondělí až čtvrtek od 7:00 do 9:00 hodin a od 17:00 do 19:00 hodin pátek od 12:00 do 19:00 hodin sobota a neděle od 7:00 do 15:00 hodin Proplavení v pondělí až čtvrtek od…",
+   "zdroj": "Státní plavební správa · O-2026/78/1",
+   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1740"
+  },
+  {
+   "datum": "2026-12-22",
+   "typ": "omezeno",
+   "voda": "Vltava",
+   "nadpis": "Plavební komora Roztoky",
+   "kdy": "Od 4. 1. 2027 do 13. 2. 2027",
+   "od": "2027-01-04",
+   "do": "2027-02-13",
+   "text": "Proplavování přes plavební komoru Roztoky je upraveno následovně: pondělí až čtvrtek od 7:00 do 9:00 hodin a od 17:00 hodin do 19:00 hodin pátek od 12:00 do 19:00 hodin sobota a neděle od 7:00 do 15:00 hodin Proplavení v pondělí až čtvrtek…",
+   "zdroj": "Státní plavební správa · O-2026/77/1",
+   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1739"
+  },
+  {
    "datum": "2026-12-18",
    "typ": "info",
    "voda": "",
