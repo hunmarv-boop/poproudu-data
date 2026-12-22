@@ -1,5 +1,5 @@
 {
- "aktualizace": "2026-12-22T07:13:03.220Z",
+ "aktualizace": "2026-12-22T09:58:40.206Z",
  "zdroj": "API/Service NtS v3 incorporated from EuRIS (eurisportal.eu)",
  "omezeni": [
   {
@@ -146,14 +146,14 @@
    "b": 825
   },
   {
-   "c": "2026/2329/0",
+   "c": "2026/2329/1",
    "od": "2026-12-21",
-   "do": "2026-12-23",
+   "do": "2026-12-22",
    "duvod": "LOWWAT",
    "text": "Zajištěný vodní stav",
    "sps": "",
    "denne": false,
-   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F2329%2F0&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
+   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F2329%2F1&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
    "v": "L",
    "kod": "VESDRA",
    "nejde": false,
@@ -185,28 +185,81 @@
      "smer": "proti"
     },
     {
-     "od": "2026-12-23",
-     "do": "2026-12-23",
+     "od": "2026-12-22",
+     "do": "2026-12-22",
      "cm": 165,
      "smer": "po"
     },
     {
-     "od": "2026-12-23",
-     "do": "2026-12-23",
+     "od": "2026-12-22",
+     "do": "2026-12-22",
      "cm": 150,
      "smer": "proti"
     }
    ]
   },
   {
-   "c": "2026/2329/0",
-   "od": "2026-12-21",
-   "do": "2026-12-23",
+   "c": "2026/2331/0",
+   "od": "2026-12-22",
+   "do": "2026-12-24",
    "duvod": "LOWWAT",
    "text": "Zajištěný vodní stav",
    "sps": "",
    "denne": false,
-   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F2329%2F0&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
+   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F2331%2F0&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
+   "v": "L",
+   "kod": "VESDRA",
+   "nejde": false,
+   "a": 726.6,
+   "b": 739.6,
+   "hodnoty": [
+    {
+     "od": "2026-12-22",
+     "do": "2026-12-22",
+     "cm": 170,
+     "smer": "po"
+    },
+    {
+     "od": "2026-12-22",
+     "do": "2026-12-22",
+     "cm": 155,
+     "smer": "proti"
+    },
+    {
+     "od": "2026-12-23",
+     "do": "2026-12-23",
+     "cm": 170,
+     "smer": "po"
+    },
+    {
+     "od": "2026-12-23",
+     "do": "2026-12-23",
+     "cm": 155,
+     "smer": "proti"
+    },
+    {
+     "od": "2026-12-24",
+     "do": "2026-12-24",
+     "cm": 165,
+     "smer": "po"
+    },
+    {
+     "od": "2026-12-24",
+     "do": "2026-12-24",
+     "cm": 150,
+     "smer": "proti"
+    }
+   ]
+  },
+  {
+   "c": "2026/2329/1",
+   "od": "2026-12-21",
+   "do": "2026-12-22",
+   "duvod": "LOWWAT",
+   "text": "Zajištěný vodní stav",
+   "sps": "",
+   "denne": false,
+   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F2329%2F1&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
    "v": "L",
    "kod": "VESDRA",
    "nejde": false,
@@ -238,14 +291,67 @@
      "smer": "proti"
     },
     {
+     "od": "2026-12-22",
+     "do": "2026-12-22",
+     "cm": 155,
+     "smer": "po"
+    },
+    {
+     "od": "2026-12-22",
+     "do": "2026-12-22",
+     "cm": 140,
+     "smer": "proti"
+    }
+   ]
+  },
+  {
+   "c": "2026/2331/0",
+   "od": "2026-12-22",
+   "do": "2026-12-24",
+   "duvod": "LOWWAT",
+   "text": "Zajištěný vodní stav",
+   "sps": "",
+   "denne": false,
+   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F2331%2F0&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
+   "v": "L",
+   "kod": "VESDRA",
+   "nejde": false,
+   "a": 739.6,
+   "b": 767.3,
+   "hodnoty": [
+    {
+     "od": "2026-12-22",
+     "do": "2026-12-22",
+     "cm": 160,
+     "smer": "po"
+    },
+    {
+     "od": "2026-12-22",
+     "do": "2026-12-22",
+     "cm": 145,
+     "smer": "proti"
+    },
+    {
      "od": "2026-12-23",
      "do": "2026-12-23",
-     "cm": 155,
+     "cm": 160,
      "smer": "po"
     },
     {
      "od": "2026-12-23",
      "do": "2026-12-23",
+     "cm": 145,
+     "smer": "proti"
+    },
+    {
+     "od": "2026-12-24",
+     "do": "2026-12-24",
+     "cm": 155,
+     "smer": "po"
+    },
+    {
+     "od": "2026-12-24",
+     "do": "2026-12-24",
      "cm": 140,
      "smer": "proti"
     }
