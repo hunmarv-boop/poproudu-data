@@ -1,5 +1,5 @@
 {
- "aktualizace": "2026-12-23T04:03:00.395Z",
+ "aktualizace": "2026-12-23T07:13:50.100Z",
  "zdroj": "API/Service NtS v3 incorporated from EuRIS (eurisportal.eu)",
  "omezeni": [
   {
@@ -531,14 +531,14 @@
    "jedna": false
   },
   {
-   "c": "2026/1135/92",
+   "c": "2026/1135/93",
    "od": "2026-06-20",
-   "do": "2026-12-23",
+   "do": "2026-12-25",
    "duvod": "LOWWAT",
    "text": "",
    "sps": "",
    "denne": true,
-   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F1135%2F92&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
+   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F1135%2F93&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
    "v": "V",
    "kod": "OBSTRU",
    "nejde": true,
