@@ -1,5 +1,5 @@
 {
- "aktualizace": "2026-12-26T03:58:17.448Z",
+ "aktualizace": "2026-12-26T07:03:10.675Z",
  "zdroj": "API/Service NtS v3 incorporated from EuRIS (eurisportal.eu)",
  "omezeni": [
   {
@@ -293,6 +293,21 @@
    ],
    "cast": "CZBBE01040LOKB108305",
    "jedna": true
+  },
+  {
+   "c": "2026/2349/0",
+   "od": "2026-12-26",
+   "do": "2026-12-28",
+   "duvod": "LEVRIS",
+   "text": "Upozorňujeme na zvýšený vodní stav – nutnost zvýšené opatrnosti za plavby i stání!",
+   "sps": "",
+   "denne": false,
+   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F2349%2F0&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
+   "v": "L",
+   "kod": "CAUTIO",
+   "nejde": false,
+   "a": 837.4,
+   "b": 869.1
   },
   {
    "c": "2025/2732/2",
