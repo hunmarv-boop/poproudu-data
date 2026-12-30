@@ -1,5 +1,5 @@
 {
- "aktualizace": "2026-12-29T18:59:50.839Z",
+ "aktualizace": "2026-12-30T04:00:12.489Z",
  "zdroj": "API/Service NtS v3 incorporated from EuRIS (eurisportal.eu)",
  "omezeni": [
   {
@@ -146,59 +146,6 @@
    "b": 825
   },
   {
-   "c": "2026/2357/1",
-   "od": "2026-12-28",
-   "do": "2026-12-29",
-   "duvod": "LOWWAT",
-   "text": "Zajištěný vodní stav",
-   "sps": "",
-   "denne": false,
-   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F2357%2F1&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
-   "v": "L",
-   "kod": "VESDRA",
-   "nejde": false,
-   "a": 726.6,
-   "b": 739.6,
-   "hodnoty": [
-    {
-     "od": "2026-12-28",
-     "do": "2026-12-28",
-     "cm": 190,
-     "smer": "po"
-    },
-    {
-     "od": "2026-12-28",
-     "do": "2026-12-28",
-     "cm": 175,
-     "smer": "proti"
-    },
-    {
-     "od": "2026-12-29",
-     "do": "2026-12-29",
-     "cm": 190,
-     "smer": "po"
-    },
-    {
-     "od": "2026-12-29",
-     "do": "2026-12-29",
-     "cm": 175,
-     "smer": "proti"
-    },
-    {
-     "od": "2026-12-29",
-     "do": "2026-12-29",
-     "cm": 185,
-     "smer": "po"
-    },
-    {
-     "od": "2026-12-29",
-     "do": "2026-12-29",
-     "cm": 170,
-     "smer": "proti"
-    }
-   ]
-  },
-  {
    "c": "2026/2368/0",
    "od": "2026-12-29",
    "do": "2026-12-31",
@@ -247,59 +194,6 @@
      "od": "2026-12-31",
      "do": "2026-12-31",
      "cm": 185,
-     "smer": "proti"
-    }
-   ]
-  },
-  {
-   "c": "2026/2357/1",
-   "od": "2026-12-28",
-   "do": "2026-12-29",
-   "duvod": "LOWWAT",
-   "text": "Zajištěný vodní stav",
-   "sps": "",
-   "denne": false,
-   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F2357%2F1&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
-   "v": "L",
-   "kod": "VESDRA",
-   "nejde": false,
-   "a": 739.6,
-   "b": 767.3,
-   "hodnoty": [
-    {
-     "od": "2026-12-28",
-     "do": "2026-12-28",
-     "cm": 180,
-     "smer": "po"
-    },
-    {
-     "od": "2026-12-28",
-     "do": "2026-12-28",
-     "cm": 165,
-     "smer": "proti"
-    },
-    {
-     "od": "2026-12-29",
-     "do": "2026-12-29",
-     "cm": 180,
-     "smer": "po"
-    },
-    {
-     "od": "2026-12-29",
-     "do": "2026-12-29",
-     "cm": 165,
-     "smer": "proti"
-    },
-    {
-     "od": "2026-12-29",
-     "do": "2026-12-29",
-     "cm": 175,
-     "smer": "po"
-    },
-    {
-     "od": "2026-12-29",
-     "do": "2026-12-29",
-     "cm": 160,
      "smer": "proti"
     }
    ]
