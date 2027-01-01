@@ -1,5 +1,5 @@
 {
- "aktualizace": "2026-12-31",
+ "aktualizace": "2027-01-01",
  "zpravy": [
   {
    "datum": "2026-12-22",
@@ -261,18 +261,6 @@
   },
   {
    "datum": "2026-07-30",
-   "typ": "zastaveno",
-   "voda": "Labe",
-   "nadpis": "Plavební komora Kostomlátky",
-   "kdy": "Ve dnech od 21. 9. 2026 do 31. 12. 2026",
-   "od": "2026-09-21",
-   "do": "2026-12-31",
-   "text": "Plavební komora Kostomlátky je mimo provoz.",
-   "zdroj": "Státní plavební správa · O-2026/13/0",
-   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1658"
-  },
-  {
-   "datum": "2026-07-30",
    "typ": "omezeno",
    "voda": "Mže",
    "nadpis": "Pokles hladiny na nádrži VD Hracholusky",
@@ -347,21 +335,6 @@
    "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1507"
   },
   {
-   "datum": "2025-08-27",
-   "typ": "omezeno",
-   "voda": "Morava",
-   "nadpis": "Pokles hladiny na sledované vodní cestě řeka Morava",
-   "kdy": "Od 27. 8. 2025 do odvolání",
-   "od": "2025-08-27",
-   "do": "",
-   "text": "Vlivem dlouhotrvajícího sucha a následným extrémně nízkým průtokům není správce vodní cesty schopen zajistit odpovídající plavební hladinu a tím zaručit bezpečnou plavební hloubku ve zdrži jezu Hodonín v km 101,823 až po ř. km 109,500 na sledované vodní cestě řeka Morava. V zájmu zajištění bezpečnosti a plynulosti provozu na sledované vodní cestě řeka Morava od ř. km 101,823 až po ř.km 109,500 doporučuje Státní…",
-   "zdroj": "Státní plavební správa · 27/2025",
-   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=430",
-   "a": 101.823,
-   "b": 109.5,
-   "mel": true
-  },
-  {
    "datum": "2025-08-20",
    "typ": "zastaveno",
    "voda": "Vltava",
@@ -374,18 +347,6 @@
    "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1475"
   },
   {
-   "datum": "2025-08-19",
-   "typ": "omezeno",
-   "voda": "",
-   "nadpis": "Pokles hladiny na vodním díle přehradní nádrž Nové Mlýny III",
-   "kdy": "Od 19. 8. 2025 do odvolání",
-   "od": "2025-08-19",
-   "do": "",
-   "text": "Vzhledem k hydrologické situaci dochází na přehradní nádrži Nové Mlýny III. k poklesu provozní vodní hladiny pod kótu 169,70 m n. m. Z tohoto důvodu není v celé části přehradní nádrže Nové Mlýny III nacházející se na k. ú. obcí Pavlov, Strachotín, Dolní Věstonice, Šakvice a Milovice zabezpečena dostatečná plavební hladina a nelze garantovat parametry plavební dráhy.",
-   "zdroj": "Státní plavební správa · 24/2025",
-   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=427"
-  },
-  {
    "datum": "2025-02-07",
    "typ": "zastaveno",
    "voda": "Morava",
@@ -396,18 +357,6 @@
    "text": "Plavba všech plavidel je z důvodu havarijního stavu mostu (ev. č.: 425-031) na silnici II/425 Lanžhot – Brodské (ř.km 79,100) na sledované vodní cestě řeka Morava v k. ú. obce Lanžhot zakázána.",
    "zdroj": "Státní plavební správa · 2/2025",
    "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=oop&id=1373"
-  },
-  {
-   "datum": "2025-02-06",
-   "typ": "omezeno",
-   "voda": "Vltava",
-   "nadpis": "Provozování pohyblivých mostů na plavebním kanále Vraňany – Hořín",
-   "kdy": "Od 6. 2. 2025 do odvolání",
-   "od": "2025-02-06",
-   "do": "",
-   "text": "Na plavebním kanále Vraňany – Hořín je obnoven provoz pohyblivých mostů: Vraňany (silniční most – k. km 9,27), Lužec nad Vltavou (železniční most – k. km 6,53), Lužec nad Vltavou (silniční most – k. km 6,44). Provoz pohyblivých mostů je v provizorním režimu a objednání na všední den je tak možné nejpozději den předem do 14:30 hodin a na víkend nejpozději v pátek do 14:30 hodin předem prostřednictvím naplánování…",
-   "zdroj": "Státní plavební správa · 5/2025",
-   "url": "https://web.sps.gov.cz/predpisy/predpis.php?typ=i&id=408"
   },
   {
    "datum": "2024-08-23",

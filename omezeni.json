@@ -1,5 +1,5 @@
 {
- "aktualizace": "2026-12-31T18:56:04.247Z",
+ "aktualizace": "2027-01-01T04:00:40.845Z",
  "zdroj": "API/Service NtS v3 incorporated from EuRIS (eurisportal.eu)",
  "omezeni": [
   {
@@ -146,59 +146,6 @@
    "b": 825
   },
   {
-   "c": "2026/2374/1",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "duvod": "LOWWAT",
-   "text": "Zajištěný vodní stav",
-   "sps": "",
-   "denne": false,
-   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F2374%2F1&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
-   "v": "L",
-   "kod": "VESDRA",
-   "nejde": false,
-   "a": 726.6,
-   "b": 739.6,
-   "hodnoty": [
-    {
-     "od": "2026-12-30",
-     "do": "2026-12-30",
-     "cm": 195,
-     "smer": "po"
-    },
-    {
-     "od": "2026-12-30",
-     "do": "2026-12-30",
-     "cm": 180,
-     "smer": "proti"
-    },
-    {
-     "od": "2026-12-31",
-     "do": "2026-12-31",
-     "cm": 190,
-     "smer": "po"
-    },
-    {
-     "od": "2026-12-31",
-     "do": "2026-12-31",
-     "cm": 175,
-     "smer": "proti"
-    },
-    {
-     "od": "2026-12-31",
-     "do": "2026-12-31",
-     "cm": 185,
-     "smer": "po"
-    },
-    {
-     "od": "2026-12-31",
-     "do": "2026-12-31",
-     "cm": 170,
-     "smer": "proti"
-    }
-   ]
-  },
-  {
    "c": "2026/2378/0",
    "od": "2026-12-31",
    "do": "2027-01-02",
@@ -247,59 +194,6 @@
      "od": "2027-01-02",
      "do": "2027-01-02",
      "cm": 170,
-     "smer": "proti"
-    }
-   ]
-  },
-  {
-   "c": "2026/2374/1",
-   "od": "2026-12-30",
-   "do": "2026-12-31",
-   "duvod": "LOWWAT",
-   "text": "Zajištěný vodní stav",
-   "sps": "",
-   "denne": false,
-   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F2374%2F1&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
-   "v": "L",
-   "kod": "VESDRA",
-   "nejde": false,
-   "a": 739.6,
-   "b": 767.3,
-   "hodnoty": [
-    {
-     "od": "2026-12-30",
-     "do": "2026-12-30",
-     "cm": 185,
-     "smer": "po"
-    },
-    {
-     "od": "2026-12-30",
-     "do": "2026-12-30",
-     "cm": 170,
-     "smer": "proti"
-    },
-    {
-     "od": "2026-12-31",
-     "do": "2026-12-31",
-     "cm": 180,
-     "smer": "po"
-    },
-    {
-     "od": "2026-12-31",
-     "do": "2026-12-31",
-     "cm": 165,
-     "smer": "proti"
-    },
-    {
-     "od": "2026-12-31",
-     "do": "2026-12-31",
-     "cm": 175,
-     "smer": "po"
-    },
-    {
-     "od": "2026-12-31",
-     "do": "2026-12-31",
-     "cm": 160,
      "smer": "proti"
     }
    ]
@@ -447,26 +341,6 @@
    ]
   },
   {
-   "c": "2026/1708/0",
-   "od": "2026-09-21",
-   "do": "2026-12-31",
-   "duvod": "WORK",
-   "text": "",
-   "sps": "oop-1658",
-   "denne": false,
-   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F1708%2F0&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
-   "v": "L",
-   "kod": "OBSTRU",
-   "nejde": true,
-   "a": 891.44,
-   "b": 891.44,
-   "kom": [
-    "25"
-   ],
-   "cast": "CZKST01060LOKB108914",
-   "jedna": false
-  },
-  {
    "c": "2025/2732/3",
    "od": "2026-08-07",
    "do": "2027-12-31",
@@ -485,29 +359,6 @@
      "od": "2026-08-07",
      "do": "2027-12-31",
      "cm": 180,
-     "smer": ""
-    }
-   ]
-  },
-  {
-   "c": "2025/2733/1",
-   "od": "2025-12-10",
-   "do": "2026-12-31",
-   "duvod": "LIMITA",
-   "text": "",
-   "sps": "oop-1539",
-   "denne": false,
-   "url": "https://www.eurisportal.eu/nts?ntsnumber=2025%2F2733%2F1&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
-   "v": "L",
-   "kod": "VESDRA",
-   "nejde": false,
-   "a": 938.8,
-   "b": 949.1,
-   "hodnoty": [
-    {
-     "od": "2025-12-10",
-     "do": "2026-12-31",
-     "cm": 80,
      "smer": ""
     }
    ]

@@ -1,5 +1,5 @@
 {
- "stav": "2026-12-31",
+ "stav": "2027-01-01",
  "zdroj": "LAVDIS a Státní plavební správa",
  "rezimy": {
   "10": [
@@ -2578,34 +2578,6 @@
    }
   ],
   "07": [
-   {
-    "od": "2027-01-01",
-    "do": "2027-01-01",
-    "dny": [
-     {
-      "d": "1234567",
-      "sv": false,
-      "iv": [
-       [
-        "00:00",
-        "01:00",
-        "open"
-       ],
-       [
-        "07:00",
-        "22:30",
-        "open"
-       ],
-       [
-        "22:30",
-        "23:00",
-        "req",
-        "Jedno proplavení proti proudu osobní lodě bez cestujících nebo malého plavidla ve 23:00 lze projednat na plavební komoře do 22:00."
-       ]
-      ]
-     }
-    ]
-   },
    {
     "od": "2027-01-02",
     "do": "2027-12-30",
