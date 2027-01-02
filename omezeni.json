@@ -1,5 +1,5 @@
 {
- "aktualizace": "2027-01-02T03:54:39.459Z",
+ "aktualizace": "2027-01-02T07:03:11.679Z",
  "zdroj": "API/Service NtS v3 incorporated from EuRIS (eurisportal.eu)",
  "omezeni": [
   {
@@ -384,6 +384,46 @@
    "jedna": true
   },
   {
+   "c": "2027/10/0",
+   "od": "2027-01-04",
+   "do": "2027-02-13",
+   "duvod": "WORK",
+   "text": "",
+   "sps": "oop-1739",
+   "denne": false,
+   "url": "https://www.eurisportal.eu/nts?ntsnumber=2027%2F10%2F0&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
+   "v": "V",
+   "kod": "SERVIC",
+   "nejde": false,
+   "a": 27,
+   "b": 27,
+   "kom": [
+    "03"
+   ],
+   "cast": "CZDLN02010LOKB100270",
+   "jedna": false
+  },
+  {
+   "c": "2027/11/0",
+   "od": "2027-01-04",
+   "do": "2027-02-13",
+   "duvod": "WORK",
+   "text": "",
+   "sps": "oop-1739",
+   "denne": false,
+   "url": "https://www.eurisportal.eu/nts?ntsnumber=2027%2F11%2F0&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
+   "v": "V",
+   "kod": "SERVIC",
+   "nejde": false,
+   "a": 35.95,
+   "b": 35.95,
+   "kom": [
+    "04"
+   ],
+   "cast": "CZRZT02010LOKB100360",
+   "jedna": false
+  },
+  {
    "c": "2026/885/0",
    "od": "2026-06-01",
    "do": "2027-06-30",
@@ -464,14 +504,14 @@
    "jedna": false
   },
   {
-   "c": "2026/1135/97",
+   "c": "2026/1135/98",
    "od": "2026-06-20",
-   "do": "2027-01-02",
+   "do": "2027-01-04",
    "duvod": "LOWWAT",
    "text": "",
    "sps": "",
    "denne": true,
-   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F1135%2F97&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
+   "url": "https://www.eurisportal.eu/nts?ntsnumber=2026%2F1135%2F98&organisation=St%C3%A1tn%C3%AD%20plavebn%C3%AD%20spr%C3%A1va&messagetype=1",
    "v": "V",
    "kod": "OBSTRU",
    "nejde": true,
